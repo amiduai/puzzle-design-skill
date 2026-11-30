@@ -45,6 +45,11 @@ git clone https://github.com/amiduai/puzzle-design-skill.git ~/.agents/skills/pu
 > - 4 队开局道具模态不同（防抄作业），最后收束到同一个终点；  
 > - 包含 1 套“一物多吃”道具复用、三层隐藏设计，以及终局“赢家盲区 / 宝藏猎人”防陪跑反转。”
 
+### 4. 一口气设计一整条“环环相扣”的 6 关单线剧本
+> “请用 `puzzle-design` 的单线咬合设计法，围绕[地点/街区]帮我串联一条 6 关环环相扣的主线：  
+> - 要求：开局道具一物多吃、第 1 关埋的伏笔在终局回旋反转、每关用“解谜即寻路”找下一站、相邻两关题型绝不重复；  
+> - 给出整条线的齿轮咬合表 + 每关的实体道具与 3 级提示。”
+
 ---
 
 ## 三、仓库内容导航
@@ -52,6 +57,7 @@ git clone https://github.com/amiduai/puzzle-design-skill.git ~/.agents/skills/pu
 | 文件 | 核心内容 |
 | :--- | :--- |
 | [`SKILL.md`](./SKILL.md) | **主工作流**：4 条出题红线（含 `X=(X明,X采,X库)` 三缺一防抄公式）+ 5 步出题法 + 3 级递进提示 + 自检清单 |
+| [`references/chain_design_recipes.md`](./references/chain_design_recipes.md) | **单线环环相扣设计法**：5 大咬合齿轮 + 综艺 10 步全链路解剖 + 3 套拿来即用的 6 关完整配方（护宝悬疑 / 茶楼内鬼 / 规则怪谈） |
 | [`references/matrix_3x5_and_book_anatomy.md`](./references/matrix_3x5_and_book_anatomy.md) | **3×5 正交矩阵**：明规/暗规归纳/破规 × 提取/映射/变换/规划/约束收敛 + 隐写定位 + `E1–E8` 三媒介切分 |
 | [`references/knowledge_and_mechanisms.md`](./references/knowledge_and_mechanisms.md) | **知识与机制库**：12 大知识工具箱 × 12 大实景核心机制 × 6 大实物与数字结合范式 |
 | [`references/variety_show_mechanisms.md`](./references/variety_show_mechanisms.md) | **综艺高阶技法**：提炼自《忙忙碌碌寻宝藏》的 8 种零贴纸题型、多线单点收束、三层隐藏、赢家盲区与宝藏猎人 |

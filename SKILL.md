@@ -31,7 +31,11 @@ license: MIT
 
 ---
 
-## 二、标准 5 步出题工作流
+## 二、标准工作流（支持「单题设计」与「整条线环环相扣设计」）
+
+> **两种模式按需切换**：
+> - **设计单个谜题/点位**：直接走下方 **5 步出题工作流**；
+> - **设计一整条 4~8 关“环环相扣”的主线**：先读取 [references/chain_design_recipes.md](./references/chain_design_recipes.md) 选定咬合结构与配方骨架，再逐关套用 5 步法填实细节，确保满足「一物多吃」「解谜即寻路」「开局埋枪 · 终局回旋」「相邻两关心智零撞车」。
 
 每次为某个点位或关卡出题时，按以下 5 步推进（每次集中搞定一个关卡或一个谜题）：
 
@@ -57,6 +61,7 @@ license: MIT
 - **矩阵与媒介切分**：阅读 [references/matrix_3x5_and_book_anatomy.md](./references/matrix_3x5_and_book_anatomy.md) —— 掌握 `3 × 5` 核心矩阵（纵轴 `①明规 / ②暗规归纳 / ③破规` × 横轴 `提取 / 映射 / 变换 / 规划 / 约束收敛` ＋ 感官/协作调制）、5 段式单题语法与 `E1–E8` 三媒介切分规范。
 - **知识与实景机制**：阅读 [references/knowledge_and_mechanisms.md](./references/knowledge_and_mechanisms.md) —— 12 大知识工具箱 × 12 大实景核心机制 × 6 大实物与数字结合范式（视差透叠、空间测距、光影投影、残卷折叠、滤镜显隐、安全拓印）。
 - **综艺高创意技法与多人博弈**：阅读 [references/variety_show_mechanisms.md](./references/variety_show_mechanisms.md) —— 提炼自《忙忙碌碌寻宝藏》的 8 种“零贴纸感”单题构造法（一物多吃、汉语声调/声韵矩阵/九宫格/物理尺寸转密码/先拍后用/最小覆盖协作），以及多线单点收束、三层隐藏体系、「赢家盲区」反转与「宝藏猎人」反藏机制。
+- **单线环环相扣与标杆配方**：阅读 [references/chain_design_recipes.md](./references/chain_design_recipes.md) —— 掌握单线串联的 5 大咬合齿轮（一物多吃、解谜即寻路、开局埋枪灯下黑回收、正放陷阱/假结案补刀/假通关撕裂、心智零撞车）、《忙忙碌碌寻宝藏》10 步全链路咬合解剖，以及 3 套可直接套用的 6 关完整配方。
 - **流控与避雷红线**：阅读 [references/escape_flow_and_playtest.md](./references/escape_flow_and_playtest.md) —— 关卡流控、防“谜题炼狱”、8 条实景产品防翻车死亡红线及盲测 4 指标。
 - **构造法与侦探库**：阅读 [references/puzzlecraft_and_story_bank.md](./references/puzzlecraft_and_story_bank.md) —— *Puzzlecraft* 谜题构造法、地点五步法（严分史实 F / 传说 L / 原创 X / 现场待核验 P）与 18 类侦探诡计库。
 
